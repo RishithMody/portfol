@@ -9,8 +9,8 @@
     <link rel="stylesheet" href="/mediaqueries.css" />
   </head>
   <body>
-    <div class="progress-bar"></div>
-    <button id="theme-toggle" class="theme-toggle">
+    <div class="scroll-progress"></div>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
         <img src="/public/moon.png" alt="Theme toggle" class="icon" />
     </button>
     <nav id="desktop-nav">
@@ -18,6 +18,7 @@
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -34,6 +35,7 @@
         </div>
         <div class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
@@ -42,12 +44,12 @@
     </nav>
     <section id="profile">
       <div class="section__pic-container">
-        <img src="/public/download.png" alt="Rishith Mody profile picture" />
+        <img src="/public/download.png" alt="Rishith Mody profile picture" loading="lazy" />
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title">Rishith Mody</h1>
-        <p class="section__text__p2">Full Stack Developer</p>
+        <p class="section__text__p2">AI Inference Engineer</p>
         <div class="btn-container">
           <button
             class="btn btn-color-2"
@@ -64,7 +66,7 @@
             src="/public/linkedin.png"
             alt="My LinkedIn profile"
             class="icon"
-            onclick="location.href='linkedin.com/in/rishith-mody-9a481a248'"
+            onclick="location.href='https://linkedin.com/in/rishith-mody-9a481a248'"
           />
           <img
             src="/public/github.png"
@@ -80,11 +82,12 @@
       <h1 class="title">About Me</h1>
       <div class="section-container">
         <div class="section__pic-container">
-          <img
-            src="/public/unnamed.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
+        <img
+          src="/public/unnamed.png"
+          alt="Profile picture"
+          class="about-pic"
+          loading="lazy"
+        />
         </div>
         <div class="about-details-container">
           <div class="about-containers">
@@ -93,6 +96,7 @@
                 src="/public/experience.png"
                 alt="Experience icon"
                 class="icon"
+                loading="lazy"
               />
               <h3>Experience</h3>
               <p>1+ years <br />Full Stack Development</p>
@@ -102,6 +106,7 @@
                 src="/public/education.png"
                 alt="Education icon"
                 class="icon"
+                loading="lazy"
               />
               <h3>Education</h3>
               <p>B.Sc. Bachelors Degree<br />In Computer Science</p>
@@ -121,8 +126,73 @@
         src="/public/arrow.png"
         alt="Arrow icon"
         class="icon arrow"
-        onclick="location.href='./#experience'"
+        onclick="location.href='./#skills'"
       />
+    </section>
+    <section id="skills">
+      <p class="section__text__p1">Core Capabilities</p>
+      <h1 class="title">Skills</h1>
+      <div class="skills-grid">
+        <div class="details-container skill-card">
+          <h3>Programming Languages</h3>
+          <ul class="skill-list">
+            <li>Java</li>
+            <li>Python</li>
+            <li>C / C++</li>
+            <li>CUDA</li>
+            <li>JavaScript / TypeScript</li>
+            <li>SQL</li>
+            <li>HTML / CSS</li>
+          </ul>
+        </div>
+        <div class="details-container skill-card">
+          <h3>Frameworks & Libraries</h3>
+          <ul class="skill-list">
+            <li>React</li>
+            <li>Angular</li>
+            <li>Next.js</li>
+            <li>Flask</li>
+            <li>TailwindCSS</li>
+            <li>Bootstrap</li>
+          </ul>
+        </div>
+        <div class="details-container skill-card">
+          <h3>Tools & Platforms</h3>
+          <ul class="skill-list">
+            <li>Git / GitHub</li>
+            <li>Docker</li>
+            <li>Kubernetes</li>
+            <li>Jupyter Notebook</li>
+            <li>Visual Studio Code</li>
+          </ul>
+        </div>
+        <div class="details-container skill-card">
+          <h3>Database Management</h3>
+          <ul class="skill-list">
+            <li>MySQL</li>
+            <li>PostgreSQL</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+        <div class="details-container skill-card">
+          <h3>Cloud Computing</h3>
+          <ul class="skill-list">
+            <li>AWS (EC2, S3, Lambda)</li>
+            <li>Azure</li>
+            <li>Vercel</li>
+          </ul>
+        </div>
+        <div class="details-container skill-card">
+          <h3>Machine Learning & AI</h3>
+          <ul class="skill-list">
+            <li>TensorFlow</li>
+            <li>PyTorch</li>
+            <li>Scikit-learn</li>
+            <li>OpenCV</li>
+            <li>ROCm</li>
+          </ul>
+        </div>
+      </div>
     </section>
     <section id="experience">
       <p class="section__text__p1">Explore My</p>
@@ -139,8 +209,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Languages</h3>
-                  <p>Python, Java, C++, C</p>
+                  <h3>Programming Languages</h3>
+                  <p>Java, Python, C, C++, CUDA, JavaScript, TypeScript, SQL, HTML/CSS</p>
                 </div>
               </article>
               <article>
@@ -150,8 +220,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Web Development</h3>
-                  <p>HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express</p>
+                  <h3>Frameworks & Libraries</h3>
+                  <p>React, Angular, Next.js, Flask, TailwindCSS, Bootstrap</p>
                 </div>
               </article>
               <article>
@@ -161,8 +231,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Databases</h3>
-                  <p>MySQL, PostgreSQL, MongoDB, Redis</p>
+                  <h3>Tools & Platforms</h3>
+                  <p>Git/GitHub, Docker, Kubernetes, Jupyter Notebook, Visual Studio Code</p>
                 </div>
               </article>
               <article>
@@ -172,8 +242,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>DevOps & Tools</h3>
-                  <p>Git, Docker, Kubernetes, CI/CD, Linux</p>
+                  <h3>Database Management</h3>
+                  <p>MySQL, PostgreSQL, MongoDB</p>
                 </div>
               </article>
               <article>
@@ -183,8 +253,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>AI & ML</h3>
-                  <p>TensorFlow, PyTorch, Scikit-learn, NLP</p>
+                  <h3>Cloud Computing</h3>
+                  <p>AWS (EC2, S3, Lambda), Azure, Vercel</p>
                 </div>
               </article>
               <article>
@@ -194,57 +264,8 @@
                   class="icon"
                 />
                 <div>
-                  <h3>Mobile Development</h3>
-                  <p>React Native, Flutter, Android</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Cloud Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="/public/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>MongoDB</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="/public/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>AWS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="/public/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Cloudflare Workers</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="/public/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
+                  <h3>Machine Learning & AI</h3>
+                  <p>TensorFlow, PyTorch, Scikit-learn, OpenCV, ROCm</p>
                 </div>
               </article>
             </div>
@@ -252,6 +273,24 @@
           <div class="details-container">
             <h2 class="experience-sub-title">Work Experience</h2>
             <div class="article-container">
+              <article>
+                <img
+                  src="/public/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Benchmark Performance Intern</h3>
+                  <p>Intel Corporation • Chandler, AZ • May 2025 - Present</p>
+                  <ul class="experience-details">
+                    <li>Built benchmarking pipelines for CPUs, GPUs, and AI accelerators using GStreamer and OpenCV, and used ONNX Runtime, PyTorch, TensorRT, and other open-source frameworks to benchmark and compare performance across hardware platforms</li>
+                    <li>Automated performance testing and analysis in Python, C/C++, and shell on Linux/Windows</li>
+                    <li>Researched and benchmarked LLMs and vision models, optimizing inference and fine-tuning efficiency</li>
+                    <li>Applied model quantization and optimization via vLLM, AMD Quark, and mixed-precision (FP32/BF16/INT8)</li>
+                    <li>Performed real-time system analysis with ftrace, cyclictest, and other rt-tests; contributed kernel and BIOS/firmware tuning patches</li>
+                  </ul>
+                </div>
+              </article>
               <article>
                 <img
                   src="/public/checkmark.png"
@@ -299,13 +338,14 @@
       <p class="section__text__p1">Browse My Recent</p>
       <h1 class="title">Projects</h1>
       <div class="experience-details-container">
-        <div class="about-containers">
+          <div class="about-containers projects-grid">
           <div class="details-container color-container">
             <div class="project-preview">
               <img 
                 src="/public/image_7Q3IiZun_1728086281791_512.webp" 
                 alt="Project One" 
                 class="project-img"
+                loading="lazy"
               />
             </div>
             <h2 class="experience-sub-title project-title">Motion Detection Vest</h2>
@@ -324,6 +364,7 @@
                     src="/public/orbitlogo.png" 
                     alt="Project 2" 
                     class="project-img"
+                    loading="lazy"
                 />
                 <div class="preview-overlay">
                     <span>View Project</span>
@@ -345,6 +386,7 @@
                     src="/public/Screenshot 2024-11-19 132658.png" 
                     alt="Project Three" 
                     class="project-img"
+                    loading="lazy"
                 />
                 <div class="preview-overlay">
                     <span>View Project</span>
@@ -396,6 +438,7 @@
         <div class="nav-links-container">
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
